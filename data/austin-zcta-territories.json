@@ -1,0 +1,351 @@
+{
+  "name": "Four balanced territories over 57 Austin-area ZCTAs",
+  "source": "US Census Bureau TIGERweb 2020 ZCTAs (POP100)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "Speaking of GIS (https://speakingofgis.com/guides/balancing-sales-territories-census-zctas)",
+  "generated": "2026-11-24",
+  "territories": [
+    {
+      "zcta5": "78610",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 45134
+    },
+    {
+      "zcta5": "78612",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 16265
+    },
+    {
+      "zcta5": "78613",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 89279
+    },
+    {
+      "zcta5": "78617",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 28832
+    },
+    {
+      "zcta5": "78634",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 37951
+    },
+    {
+      "zcta5": "78641",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 83426
+    },
+    {
+      "zcta5": "78645",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 14051
+    },
+    {
+      "zcta5": "78652",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 5831
+    },
+    {
+      "zcta5": "78653",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 31167
+    },
+    {
+      "zcta5": "78660",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 110955
+    },
+    {
+      "zcta5": "78664",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 60287
+    },
+    {
+      "zcta5": "78665",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 61577
+    },
+    {
+      "zcta5": "78681",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 57503
+    },
+    {
+      "zcta5": "78701",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 11625
+    },
+    {
+      "zcta5": "78702",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 25910
+    },
+    {
+      "zcta5": "78703",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 22194
+    },
+    {
+      "zcta5": "78704",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 49197
+    },
+    {
+      "zcta5": "78705",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 36535
+    },
+    {
+      "zcta5": "78712",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 351
+    },
+    {
+      "zcta5": "78717",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 36987
+    },
+    {
+      "zcta5": "78719",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 2004
+    },
+    {
+      "zcta5": "78721",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 11316
+    },
+    {
+      "zcta5": "78722",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 6618
+    },
+    {
+      "zcta5": "78723",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 34522
+    },
+    {
+      "zcta5": "78724",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 29680
+    },
+    {
+      "zcta5": "78725",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 10301
+    },
+    {
+      "zcta5": "78726",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 15618
+    },
+    {
+      "zcta5": "78727",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 29928
+    },
+    {
+      "zcta5": "78728",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 25555
+    },
+    {
+      "zcta5": "78729",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 31829
+    },
+    {
+      "zcta5": "78730",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 9403
+    },
+    {
+      "zcta5": "78731",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 27240
+    },
+    {
+      "zcta5": "78732",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 19128
+    },
+    {
+      "zcta5": "78733",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 9347
+    },
+    {
+      "zcta5": "78734",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 22963
+    },
+    {
+      "zcta5": "78735",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 20983
+    },
+    {
+      "zcta5": "78736",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 10165
+    },
+    {
+      "zcta5": "78737",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 20996
+    },
+    {
+      "zcta5": "78738",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 29529
+    },
+    {
+      "zcta5": "78739",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 21854
+    },
+    {
+      "zcta5": "78741",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 49344
+    },
+    {
+      "zcta5": "78742",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 964
+    },
+    {
+      "zcta5": "78744",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 51048
+    },
+    {
+      "zcta5": "78745",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 59843
+    },
+    {
+      "zcta5": "78746",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 29106
+    },
+    {
+      "zcta5": "78747",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 21891
+    },
+    {
+      "zcta5": "78748",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 55226
+    },
+    {
+      "zcta5": "78749",
+      "territory_id": 2,
+      "territory_name": "West",
+      "population_2020": 35239
+    },
+    {
+      "zcta5": "78750",
+      "territory_id": 3,
+      "territory_name": "Central",
+      "population_2020": 28348
+    },
+    {
+      "zcta5": "78751",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 17071
+    },
+    {
+      "zcta5": "78752",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 19289
+    },
+    {
+      "zcta5": "78753",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 58761
+    },
+    {
+      "zcta5": "78754",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 27020
+    },
+    {
+      "zcta5": "78756",
+      "territory_id": 4,
+      "territory_name": "South",
+      "population_2020": 8426
+    },
+    {
+      "zcta5": "78757",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 23847
+    },
+    {
+      "zcta5": "78758",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 49831
+    },
+    {
+      "zcta5": "78759",
+      "territory_id": 1,
+      "territory_name": "North",
+      "population_2020": 42333
+    }
+  ]
+}
